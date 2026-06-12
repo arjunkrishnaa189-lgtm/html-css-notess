@@ -1,0 +1,33 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.container{
+    display: grid;
+    height: 100vh;
+    grid-template-columns: repeat(3, 200px);
+    grid-template-rows: repeat(2, 200px);
+    background-color: rgb(199, 214, 226);
+
+    justify-content: center;
+    align-content: center;
+
+    justify-items: start;
+    align-items: center;
+
+    justify-items: stretch;
+    align-items: stretch;
+}
+
+.item{
+    width: 100px;
+    height: 100px;
+    border: 1px solid green;
+}
+
+.five{
+    justify-self: center;
+    align-self: center;
+
+}

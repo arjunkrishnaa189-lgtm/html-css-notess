@@ -1,0 +1,59 @@
+body{
+    background-color:#f1f3f6;
+    font-family:Arial, sans-serif;
+}
+
+.product-section{
+    display:flex;
+    justify-content:space-evenly;
+    gap:20px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+.product-card{
+    width:180px;
+    text-align:center;
+    padding:15px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 8px 15px rgba(0,0,0,0.2);
+}
+
+.product-card img{
+    width:100px;
+    height:120px;
+    object-fit:contain;
+}
+
+.product-card p{
+    color:black;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.product-card h4{
+    color:#006400;
+}
+
+/* Background Colors */
+.brazil{
+    background-color:#fff59d;
+}
+
+.argentina{
+    background-color:#bbdefb;
+}
+
+.portugal{
+    background-color:#c8e6c9;
+}
+
+.spain{
+    background-color:#ffccbc;
+}

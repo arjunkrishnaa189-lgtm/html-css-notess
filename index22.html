@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Scrolling Image Effects</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    section {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    img {
+      width: 300px;
+      height: auto;
+      margin: 20px;
+      transition: transform 1s ease, opacity 1s ease;
+      opacity: 0.5;
+    }
+
+    /* Zoom effect when visible */
+    .show {
+      transform: scale(1.2);
+      opacity: 1;
+    }
+
+    /* Flowing animation */
+    .flow {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+      100% { transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <section>
+    <img src="shank.jpeg" alt="Photo 1">
+    <img src="shank.jpeg" alt="Photo 2">
+    <img src="shank.jpeg" alt="Photo 3">
+  </section>
+
+  <section>
+    <img src="shank.jpeg" alt="Photo 4">
+    <img src="shank.jpeg" alt="Photo 5">
+    <img src="shank.jpeg" alt="Photo 6">
+  </section>
+
+  <script>
+    // Reveal images with zoom effect when scrolling
+    const images = document.querySelectorAll("img");
+
+    window.addEventListener("scroll", () => {
+      images.forEach(img => {
+        const rect = img.getBoundingClientRect();
+        if (rect.top < window.innerHeight && rect.bottom > 0) {
+          img.classList.add("show", "flow");
+        } else {
+          img.classList.remove("show", "flow");
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

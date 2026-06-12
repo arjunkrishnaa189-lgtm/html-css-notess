@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio Website</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+        }
+
+        header{
+            background:#1e3a8a;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav{
+            background:#111827;
+            padding:15px;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+            justify-content:center;
+            gap:30px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        .hero{
+            text-align:center;
+            padding:60px 20px;
+            background:linear-gradient(to right,#2563eb,#7c3aed);
+            color:white;
+        }
+
+        .hero button{
+            padding:12px 25px;
+            border:none;
+            background:white;
+            color:#2563eb;
+            font-weight:bold;
+            border-radius:5px;
+            cursor:pointer;
+            margin-top:15px;
+        }
+
+        section{
+            padding:40px;
+            max-width:1100px;
+            margin:auto;
+        }
+
+        .card-container{
+            display:flex;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            background:white;
+            padding:20px;
+            flex:1;
+            min-width:250px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            background:white;
+        }
+
+        table,th,td{
+            border:1px solid #ddd;
+        }
+
+        th,td{
+            padding:12px;
+            text-align:center;
+        }
+
+        th{
+            background:#2563eb;
+            color:white;
+        }
+
+        form{
+            background:white;
+            padding:20px;
+            border-radius:10px;
+        }
+
+        input, textarea, select{
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+        }
+
+        input[type="submit"]{
+            background:#2563eb;
+            color:white;
+            border:none;
+            cursor:pointer;
+        }
+
+        footer{
+            background:#111827;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My Website</h1>
+        <p>HTML + CSS Complete Demo Project</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <h2>Hello, I'm Arjun</h2>
+        <p>B.Tech CSE Student | Developer | Future Entrepreneur</p>
+        <button onclick="alert('Welcome to my website!')">
+            Click Me
+        </button>
+    </div>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <br>
+        <p>
+            I am a Computer Science Engineering student passionate about
+            technology, AI, startups, football, and software development.
+            My goal is to build innovative products and create a successful
+            technology company in the future.
+        </p>
+    </section>
+
+    <section id="services">
+        <h2>Services</h2>
+        <br>
+
+        <div class="card-container">
+
+            <div class="card">
+                <h3>Web Development</h3>
+                <p>
+                    Creating responsive and modern websites using
+                    HTML, CSS and JavaScript.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Python Programming</h3>
+                <p>
+                    Building applications and solving problems
+                    using Python.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>AI Projects</h3>
+                <p>
+                    Developing intelligent applications and
+                    automation solutions.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills Table</h2>
+        <br>
+
+        <table>
+            <tr>
+                <th>Skill</th>
+                <th>Level</th>
+                <th>Experience</th>
+            </tr>
+
+            <tr>
+                <td>HTML</td>
+                <td>Intermediate</td>
+                <td>1 Year</td>
+            </tr>
+
+            <tr>
+                <td>CSS</td>
+                <td>Intermediate</td>
+                <td>1 Year</td>
+            </tr>
+
+            <tr>
+                <td>Python</td>
+                <td>Intermediate</td>
+                <td>2 Years</td>
+            </tr>
+
+            <tr>
+                <td>C Programming</td>
+                <td>Beginner</td>
+                <td>1 Year</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>My Hobbies</h2>
+        <br>
+
+        <ul>
+            <li>Football</li>
+            <li>Reading Books</li>
+            <li>Coding</li>
+            <li>Technology Research</li>
+        </ul>
+
+        <br>
+
+        <h2>Daily Goals</h2>
+        <ol>
+            <li>Learn New Skills</li>
+            <li>Practice Coding</li>
+            <li>Exercise</li>
+            <li>Read Articles</li>
+        </ol>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Form</h2>
+        <br>
+
+        <form>
+
+            <label>Name</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter your phone">
+
+            <label>Course</label>
+            <select>
+                <option>B.Tech CSE</option>
+                <option>BCA</option>
+                <option>MCA</option>
+                <option>M.Tech</option>
+            </select>
+
+            <label>Message</label>
+            <textarea rows="5"
+            placeholder="Enter your message"></textarea>
+
+            <input type="submit" value="Send Message">
+
+        </form>
+    </section>
+
+    <footer>
+        <p>
+            © 2026 My Portfolio Website | Designed with HTML & CSS
+        </p>
+    </footer>
+
+</body>
+</html>
